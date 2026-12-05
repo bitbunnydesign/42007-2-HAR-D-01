@@ -1,0 +1,3 @@
+Record=TopLevelDocument|FileName=SCH-42007-D-01.SchDoc|SheetNumber=1
+Record=SheetSymbol|SourceDocument=SCH-42007-D-01.SchDoc|Designator=Interconnection|SchDesignator=Interconnection|FileName=SCH-42007-DA-01.SchDoc|SheetNumber=2|SymbolType=Normal|RawFileName=SCH-42007-DA-01.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
+Record=SheetSymbol|SourceDocument=SCH-42007-DA-01.SchDoc|Designator=Beatmasher v4 circuit|SchDesignator=Beatmasher v4 circuit|FileName=SCH-42007-DB-01.SchDoc|SheetNumber=3|SymbolType=Normal|RawFileName=SCH-42007-DB-01.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 

@@ -1,0 +1,37 @@
+
+# Created by https://www.gitignore.io/api/altium
+*.zip
+*.zip
+*.7zip
+
+### Altium ###
+# Previews Folders
+**/__Previews/
+**/.LOG
+*.LOG
+
+# History Folders
+**/History/*
+
+# Project Logs
+Project\ Logs*/
+
+# Project Outputs
+Project\ Outputs*/
+
+# Auto-conversion notices
+*.PcbDoc.htm
+
+# Access lock file for dbLib sources
+**/*.ldb
+
+# Step files too large for source control
+#*.step
+#*.stp
+
+
+# End of https://www.gitignore.io/api/altium
+
+
+# Keep the project-owned footprint library with the Altium project.
+!/Altium/Libraries/42007-D-01.PcbLib
