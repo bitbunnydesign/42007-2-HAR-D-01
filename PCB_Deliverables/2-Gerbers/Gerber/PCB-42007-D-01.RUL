@@ -1,0 +1,10 @@
+DRC Rules Export File for PCB: C:\git\bitbunny\Fastwork\42007-Anemone\42007-2-HAR-D-01\Altium\PCB\PCB-42007-D-01.PcbDoc
+RuleKind=ShortCircuit|RuleName=ShortCircuit|Scope=Board|Allowed=0
+RuleKind=SolderMaskExpansion|RuleName=SolderMaskExpansion|Scope=Board|Minimum=1.97
+RuleKind=Width|RuleName=Width|Scope=Board|Minimum=5.71
+RuleKind=Clearance|RuleName=Clearance_Internal Layers|Scope=Board|Minimum=5.00
+RuleKind=Clearance|RuleName=Clearance_External Layers|Scope=Board|Minimum=5.00
+RuleKind=Clearance|RuleName=Clearance_Polygon|Scope=Board|Minimum=7.87
+RuleKind=Clearance|RuleName=Clearance_HV|Scope=Board|Minimum=23.62
+RuleKind=Clearance|RuleName=Clearance_Impedance|Scope=Board|Minimum=17.72
+RuleKind=Clearance|RuleName=Clearance|Scope=Board|Minimum=11.81

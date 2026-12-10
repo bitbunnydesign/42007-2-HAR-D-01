@@ -1,0 +1,3 @@
+Layer Pairs Export File for PCB: C:\git\bitbunny\Fastwork\42007-Anemone\42007-2-HAR-D-01\Altium\PCB\PCB-42007-D-01.PcbDoc
+LayersSetName=Top_Bot_Thru_Holes|DrillFile=pcb-42007-d-01-roundholes.txt|DrillLayers=gtl,gp1,g1,gbl
+LayersSetName=Top_Bot_Slot_Holes|DrillFile=pcb-42007-d-01-slotholes.txt|DrillLayers=gtl,gp1,g1,gbl
